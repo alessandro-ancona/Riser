@@ -9,7 +9,7 @@ permalink: /privacy/
 
 _Ultimo aggiornamento: 21 novembre 2026_
 
-Riser è un'app per programmare i tuoi allenamenti, con schede ed esercizi interamente personalizzabili, e sessioni di allenamento guidate, sviluppata da **Alessandro Ancona** (sviluppatore individuale), titolare del trattamento ai sensi del Regolamento (UE) 2016/679 (GDPR). È pensata per funzionare interamente sul tuo iPhone.
+Riser è un'app per programmare i tuoi allenamenti, con schede ed esercizi interamente personalizzabili, e sessioni di allenamento guidate, sviluppata da **Alessandro Vincenzo Ancona** (sviluppatore individuale), titolare del trattamento ai sensi del Regolamento (UE) 2016/679 (GDPR). È pensata per funzionare interamente sul tuo iPhone.
 
 ## Dati raccolti
 
@@ -70,7 +70,7 @@ Per domande su questa informativa: **riser.helpme@gmail.com**
 
 _Last updated: November 21, 2026_
 
-Riser is a workout programming app with fully customizable plans and exercises and guided training sessions, developed by **Alessandro Ancona** (individual developer), data controller under Regulation (EU) 2016/679 (GDPR). It is designed to run entirely on your iPhone.
+Riser is a workout programming app with fully customizable plans and exercises and guided training sessions, developed by **Alessandro Vincenzo Ancona** (individual developer), data controller under Regulation (EU) 2016/679 (GDPR). It is designed to run entirely on your iPhone.
 
 ## Data collected
 

@@ -7,9 +7,9 @@ permalink: /privacy/
 
 # Informativa sulla privacy
 
-_Ultimo aggiornamento: 21 novembre 2026_
+_Ultimo aggiornamento: 25 novembre 2026_
 
-Riser è un'app per programmare i tuoi allenamenti, con schede ed esercizi interamente personalizzabili, e sessioni di allenamento guidate, sviluppata da **Alessandro Vincenzo Ancona** (sviluppatore individuale), titolare del trattamento ai sensi del Regolamento (UE) 2016/679 (GDPR). È pensata per funzionare interamente sul tuo iPhone.
+Riser è un'app per programmare i tuoi allenamenti, con schede ed esercizi interamente personalizzabili, e sessioni di allenamento guidate, sviluppata da **Alessandro Ancona** (sviluppatore individuale), titolare del trattamento ai sensi del Regolamento (UE) 2016/679 (GDPR). È pensata per funzionare interamente sul tuo iPhone.
 
 ## Dati raccolti
 
@@ -24,7 +24,7 @@ Schede, allenamenti svolti, impostazioni ed esercizi personalizzati sono salvati
 L'accesso a Salute è facoltativo e viene chiesto solo se attivi *Registra in Salute* nelle Impostazioni.
 
 - **Scrittura**: l'allenamento (tipo, durata senza pause), l'energia attiva stimata e lo sforzo percepito che indichi a fine sessione, così l'allenamento compare in Salute e Fitness e conta per gli anelli Attività.
-- **Lettura**: la frequenza cardiaca, per mostrarti la media della sessione se indossi un Apple Watch, e il peso, per stimare le calorie.
+- **Lettura**: la frequenza cardiaca, per mostrarti media e massima degli allenamenti se indossi un Apple Watch e per stimare la tua condizione, e il peso, per stimare le calorie.
 
 I dati di Salute restano sul dispositivo, non vengono condivisi con nessuno e non sono usati per pubblicità. Puoi revocare l'accesso in qualsiasi momento da Impostazioni → Privacy e sicurezza → Salute → Riser.
 
@@ -68,9 +68,9 @@ Per domande su questa informativa: **riser.helpme@gmail.com**
 
 # Privacy Policy
 
-_Last updated: November 21, 2026_
+_Last updated: November 25, 2026_
 
-Riser is a workout programming app with fully customizable plans and exercises and guided training sessions, developed by **Alessandro Vincenzo Ancona** (individual developer), data controller under Regulation (EU) 2016/679 (GDPR). It is designed to run entirely on your iPhone.
+Riser is a workout programming app with fully customizable plans and exercises and guided training sessions, developed by **Alessandro Ancona** (individual developer), data controller under Regulation (EU) 2016/679 (GDPR). It is designed to run entirely on your iPhone.
 
 ## Data collected
 
@@ -85,7 +85,7 @@ Plans, completed workouts, settings and custom exercises are stored only on your
 Access to Health is optional and is requested only if you turn on the *Save to Health* setting.
 
 - **Write**: the workout (type, duration excluding pauses), the estimated active energy and the perceived effort you enter at the end of a session, so the workout appears in Health and Fitness and counts toward your Activity rings.
-- **Read**: heart rate, to show your session average if you wear an Apple Watch, and body weight, to estimate calories.
+- **Read**: heart rate, to show your workout average and peak if you wear an Apple Watch and to estimate your condition, and body weight, to estimate calories.
 
 Health data stays on your device, is never shared with anyone and is not used for advertising. You can revoke access at any time in Settings → Privacy & Security → Health → Riser.
 

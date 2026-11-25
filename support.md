@@ -17,14 +17,23 @@ Al primo avvio puoi creare una scheda su misura rispondendo a sei domande, prova
 **Come creo una scheda su misura?**
 Al primo avvio scegli *Crea la scheda su misura*, oppure tab Schede → + → *Scheda su misura*. Rispondi a sei domande: obiettivo, livello, giorni (ed eventualmente l'orario), durata delle sedute e della scheda, attrezzi che hai e cosa evitare (ginocchia, schiena, spalle, salti). Riser compone gli allenamenti con gli esercizi della libreria, ti mostra l'anteprima e la salva come scheda attiva; puoi modificarla quando vuoi dall'editor. Tutto avviene sul tuo iPhone, senza connessione.
 
-**Come mi faccio scrivere una scheda da un'AI?**
-Tab Schede → + → *Copia prompt per l'AI*. Incolla il testo nel tuo assistente AI e lascia che ti proponga una scheda di allenamento, ti chiederà di definire l'obiettivo, attrezzi e tempo a disposizione. Poi importa il testo JSON che ti restituisce con + → *Incolla JSON*. Puoi anche salvare l'output come file di estensione .json e importarlo tramite il tasto Importa da file.
+**Come mi faccio scrivere una scheda o un allenamento da un'AI?**
+Tab Schede → + → *Copia prompt per l'AI*. Incolla il testo nel tuo assistente AI: ti chiede se vuoi una scheda completa o un singolo allenamento e se convertire quello che hai già (testo, documento o foto) o crearlo nuovo e, in quel caso, ti fa le stesse domande della scheda su misura (obiettivo, livello, giorni, durata, attrezzi e limitazioni). Alla fine ti dà un file .riserplan (scheda) o .riserworkout (allenamento): toccalo e aprilo con Riser, oppure salvalo e importalo con + → *Importa da file*. Se l'assistente non può creare file ti dà il testo JSON: copialo e importalo con + → *Incolla JSON*.
+
+**Posso condividere o spostare un solo allenamento?**
+Sì. Apri l'allenamento dalla scheda: *Condividi allenamento* crea un file .riserworkout da mandare con Messaggi, Mail o AirDrop; chi lo apre con Riser sceglie la scheda e se aggiungerlo o sostituire uno dei suoi allenamenti, che mantiene giorni e orari. *Copia in un'altra scheda* fa lo stesso tra le tue schede.
+
+**Cos'è la Condizione in Oggi?**
+Una stima della tendenza della tua forma, in cinque livelli (da doppia freccia su a doppia freccia giù). Riser la calcola sul tuo iPhone da quanto ti alleni nelle ultime settimane rispetto a prima, da come rispondi agli stessi allenamenti (lo sforzo che indichi a fine sessione e, con Apple Watch, la frequenza media) e da eventuali settimane molto più pesanti del solito. Servono almeno tre allenamenti in due settimane: prima vedi "Pochi dati". È un'indicazione, non un parere medico.
+
+**Dove trovo la libreria degli esercizi?**
+Tab Schede → pulsante con il manubrio in alto: ricerca, filtri, dettagli ed esercizi personalizzati.
 
 **Il timer continua se blocco il telefono?**
 Sì: la Live Activity mostra il tempo sulla schermata di blocco e, se hai concesso le notifiche, un avviso ti richiama a fine recupero.
 
 **Come registro gli allenamenti in Salute?**
-Impostazioni → Salute → *Registra in Salute*. Le calorie sono una stima (MET × peso).
+Impostazioni → Salute → *Registra in Salute*, oppure l'interruttore nell'anteprima dell'allenamento. Le calorie sono una stima (MET × peso). Con Salute attivo, durante l'allenamento timer e Dynamic Island vanno avanti da soli anche a telefono bloccato.
 
 **Posso cambiare unità di misura?**
 Sì, da Oggi → Simbolo ingranaggio (Impostazioni) → Unità di misura.
@@ -61,14 +70,23 @@ On first launch you can create a tailored plan by answering six questions, try t
 **How do I get a tailored plan?**
 On first launch choose *Create a tailored plan*, or go to Plans → + → *Tailored plan*. Answer six questions: goal, level, days (and optionally a time), session and plan length, the equipment you have and what to avoid (knees, lower back, shoulders, jumping). Riser builds the workouts from the exercise library, shows you a preview and saves it as your active plan; you can edit it anytime in the editor. Everything happens on your iPhone, offline.
 
-**How do I have an AI write a plan for me?**
-Plans tab → + → *Copy AI prompt*. Paste the text into your AI assistant and let it suggest a training plan: it will ask you to define your goal, equipment and available time. Then import the JSON text it gives back with + → *Paste JSON*. You can also save the output as a .json file and import it with *Import from file*.
+**How do I have an AI write a plan or a workout for me?**
+Plans tab → + → *Copy AI prompt*. Paste the text into your AI assistant: it asks whether you want a complete plan or a single workout and whether to convert what you already have (text, document or photo) or create it from scratch and, in that case, asks you the same questions as the tailored plan (goal, level, days, length, equipment and limitations). At the end it gives you a .riserplan file (plan) or a .riserworkout file (workout): tap it and open it with Riser, or save it and import it with + → *Import from file*. If the assistant can't create files it gives you the JSON text: copy it and import it with + → *Paste JSON*.
+
+**Can I share or move a single workout?**
+Yes. Open the workout from its plan: *Share workout* creates a .riserworkout file to send via Messages, Mail or AirDrop; whoever opens it in Riser picks the plan and whether to add it or replace one of its workouts, which keeps its days and times. *Copy to another plan* does the same between your own plans.
+
+**What is Condition in Today?**
+An estimate of your fitness trend, in five levels (from double arrow up to double arrow down). Riser computes it on your iPhone from how much you've trained in recent weeks compared with before, how you respond to the same workouts (the effort you enter at the end of a session and, with an Apple Watch, your average heart rate) and any weeks much harder than usual. It needs at least three workouts over two weeks: until then you see "Not enough data". It's a guide, not medical advice.
+
+**Where is the exercise library?**
+Plans tab → dumbbell button at the top: search, filters, details and custom exercises.
 
 **Does the timer keep going when I lock my phone?**
 Yes: the Live Activity shows the time on the Lock Screen and, if you allowed notifications, an alert calls you back when a rest ends.
 
 **How do I save workouts to Health?**
-Settings → Health → *Save to Health*. Calories are an estimate (MET × body weight).
+Settings → Health → *Save to Health*, or the toggle in the workout preview. Calories are an estimate (MET × body weight). With Health on, during a workout the timer and the Dynamic Island keep going by themselves even with the phone locked.
 
 **Can I change units?**
 Yes, from Today → gear icon (Settings) → Units.
